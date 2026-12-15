@@ -1,0 +1,13 @@
+🤖 Completed Module 05: AI Agents, Tools & Automation in my Codomax Generative AI Internship!
+
+Moved from single-turn chatbots to an autonomous **Multi-Step AI Agent** capable of planning actions, calling tools, and managing persistent state.
+
+What I built in Module 05:
+🔹 Agent Lifecycle Loop: Implemented the full `Understand Task → Decide Action → Use Tool → Process Result → Respond` execution trace.
+🔹 Function & Tool Calling: Connected the agent to a SQLite task database, a safe AST arithmetic evaluator, and a GitHub REST API tool.
+🔹 Memory & State Management: Tracked short-term conversation context alongside persistent SQLite memory across sessions.
+🔹 Safety & Reliability Guardrails: Enforced a tool allowlist, `max_steps` loop budget, and injection pattern checks to keep execution bounded and safe.
+
+Final milestone ahead: Module 06 — Full-Stack GenAI Capstone Project!
+
+#GenerativeAI #AIAgents #ToolCalling #Automation #Python #SQLite #LLM #Codomax #AIInternship
